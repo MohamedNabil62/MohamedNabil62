@@ -17,4 +17,4 @@ Flutter and Dart · Bloc/Cubit · Clean Architecture · Dio · get_it · WebSock
 
 ## Contact
 
-Email: mn1462@fayoum.edu.eg
+Email: mohamednabil622002@gmail.com
